@@ -1,6 +1,6 @@
 // =============================================================================
 // File        : async_fifo.sv
-// Author      : Acrabby
+// Author      : acrabby
 // Description : Asynchronous FIFO — Top-Level Wrapper (Clock Domain Crossing)
 //
 // Reference   : Clifford E. Cummings - "Simulation and Synthesis Techniques 

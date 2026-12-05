@@ -1,6 +1,6 @@
 // =============================================================================
 // File        : sync_r2w.sv
-// Author      : Acrabby
+// Author      : acrabby
 // Description : 2-Flop Synchronizer — Read pointer into Write clock domain
 //
 // Reference   : Clifford E. Cummings - SNUG 2002 (Async FIFO Design)

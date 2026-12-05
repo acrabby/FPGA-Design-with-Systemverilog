@@ -1,6 +1,6 @@
 // =============================================================================
 // File        : rptr_empty.sv
-// Author      : Acrabby
+// Author      : acrabby
 // Description : Read Pointer Logic + Empty Flag Generation
 //
 // Reference   : Clifford E. Cummings - SNUG 2002 (Async FIFO Design)

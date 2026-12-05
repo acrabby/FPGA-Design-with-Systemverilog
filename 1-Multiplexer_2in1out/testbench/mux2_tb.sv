@@ -1,7 +1,7 @@
 `timescale 1ns / 1ps
 //////////////////////////////////////////////////////////////////////////////////
-// Company: acrabby
-// Engineer: Acrabby 
+// Company: acrabby.com
+// Engineer: acrabby 
 // 
 // Create Date: 08.05.2021 16:13:31
 // Design Name: mux2_tb.sv

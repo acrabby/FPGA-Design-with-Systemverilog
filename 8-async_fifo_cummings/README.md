@@ -1,6 +1,6 @@
 # Asynchronous FIFO — Clock Domain Crossing (CDC)
 
-Made by : Acrabby
+Made by : acrabby
 
 A vendor-agnostic, silicon-proven Asynchronous FIFO in SystemVerilog for safe data transfer between two independent clock domains.
 

@@ -1,6 +1,6 @@
 // =============================================================================
 // File        : wptr_full.sv
-// Author      : Acrabby
+// Author      : acrabby
 // Description : Write Pointer Logic + Full Flag Generation
 //
 // Reference   : Clifford E. Cummings - "Simulation and Synthesis Techniques

@@ -1,6 +1,6 @@
 // =============================================================================
 // File        : fifo_mem.sv
-// Author      : Acrabby
+// Author      : acrabby
 // Description : Simple Dual-Port RAM (1 write port, 1 read port)
 //
 // Reference   : Clifford E. Cummings - SNUG 2002 (Async FIFO Design)

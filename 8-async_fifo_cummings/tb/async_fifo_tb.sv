@@ -1,6 +1,6 @@
 // =============================================================================
 // File        : async_fifo_tb.sv
-// Author      : Acrabby
+// Author      : acrabby
 // Description : Sanity Testbench for Async FIFO (CDC)
 //
 // Purpose     : This is a directed, self-checking testbench that validates
